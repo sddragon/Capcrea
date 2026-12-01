@@ -20,8 +20,8 @@ class CreatureFactory extends Factory
         return [
             'nom'=>fake()->unique()->randomElement(['Ferover','Wafée','Luminy','Silfy','Ultimatron','Nocturia','Lignis','Wyren','Freezy','Lioart','Hygarie','Monlibri','Cataschat','Ethernia','Cielue']),
             'type'=>fake()->randomElement(Creature::TYPES),
-            'points_de_vie'=>fake()->numberBetween(1, 300),
-            'attaque'=>fake()->numberBetween(1, 100),
+            'points_de_vie'=>fake()->numberBetween(20, 300),
+            'attaque'=>fake()->numberBetween(5, 120),
             'description'=>fake()->randomElement([
                 "Une créature féroce au pelage rougeoyant, connue pour sa puissance et son tempérament combatif.",
                 "Une petite créature adorable et gourmande, toujours prête à partager sa bonne humeur.",

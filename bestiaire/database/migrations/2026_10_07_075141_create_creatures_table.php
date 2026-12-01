@@ -14,10 +14,10 @@ return new class extends Migration
         Schema::create('creatures', function (Blueprint $table) {
             $table->id();
             $table->timestamps();
-            $table->String('nom',50);
+            $table->string('nom', 50);
             $table->string('type',20);
             $table->unsignedInteger('points_de_vie');
-            $table->integer('attaque');
+            $table->unsignedInteger('attaque');
             $table->text('description')->nullable();
         });
     }
